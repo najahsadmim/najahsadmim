@@ -6,7 +6,17 @@
 
 **Computer Science Undergraduate | Curious Mind | Occasional Experimenter**
 
-[LinkedIn](https://www.linkedin.com/in/najahsadmim/) · [Email](mailto:najahsadmimomi@gmail.com) · [GitHub](https://github.com/najahsadmim)
+<p align="left">
+  <a href="mailto:najahsadmimomi@gmail.com">
+    <img src="https://img.shields.io/badge/Email-702B45?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/najahsadmim/">
+    <img src="https://img.shields.io/badge/LinkedIn-702B45?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/najahsadmim">
+    <img src="https://img.shields.io/badge/GitHub-702B45?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+</p>
 
 </div>
 
