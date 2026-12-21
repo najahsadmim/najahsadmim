@@ -1,12 +1,11 @@
 
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1023,50:702B45,100:A65B72&height=190&section=header&text=NAJAH%20SADMIM&fontSize=38&fontColor=F8E9EE&fontAlignY=42&font=Press%20Start%202P&animation=fadeIn" width="100%" />
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1023,50:702B45,100:A65B72&height=190&section=header&text=NAJAH%20SADMIM&fontSize=34&fontColor=F8E9EE&fontAlignY=42&font=Press%20Start%202P&animation=fadeIn" width="100%" />
+</p>
 
 **Computer Science Undergraduate | Curious Mind | Occasional Experimenter**
 
-<p align="left">
+<p align="center">
   <a href="mailto:najahsadmimomi@gmail.com">
     <img src="https://img.shields.io/badge/Email-702B45?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
