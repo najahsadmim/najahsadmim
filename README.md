@@ -42,14 +42,14 @@ My interests currently revolve around natural language processing, trustworthy A
 - **TikTok Claims Classification:** Experimenting with ways to distinguish claims from opinions in short-form video content.
 - **HerWILL Sprout:** Contributing to an AI-powered learning platform.
 
-
 ### My GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=najahsadmim&bg_color=1F1017&color=E8C5D0&line=9B4565&point=F0B6C8&area=true&area_color=702B45&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+<img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=najahsadmim&bg_color=1F1017&color=E8C5D0&line=9B4565&point=F0B6C8&area=true&area_color=702B45&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
 
 </div>
+
 
 ### Outside the terminal
 
