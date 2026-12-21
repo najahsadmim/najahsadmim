@@ -1,11 +1,10 @@
 
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=4B172B&height=140&section=header&text=Najah%20Sadmim&fontSize=42&fontColor=F8E9EE&fontAlignY=55" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1023,50:702B45,100:A65B72&height=190&section=header&text=NAJAH%20SADMIM&fontSize=38&fontColor=F8E9EE&fontAlignY=42&font=Press%20Start%202P&animation=fadeIn" width="100%" />
 
 **Computer Science Undergraduate | Curious Mind | Occasional Experimenter**
-
-Dhaka, Bangladesh
 
 [LinkedIn](https://www.linkedin.com/in/najahsadmim/) · [Email](mailto:najahsadmimomi@gmail.com) · [GitHub](https://github.com/najahsadmim)
 
@@ -42,6 +41,15 @@ My interests currently revolve around natural language processing, trustworthy A
 - **Adult Income Prediction:** Exploring classification and clustering through machine learning.
 - **TikTok Claims Classification:** Experimenting with ways to distinguish claims from opinions in short-form video content.
 - **HerWILL Sprout:** Contributing to an AI-powered learning platform.
+
+
+### My GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=najahsadmim&bg_color=1F1017&color=E8C5D0&line=9B4565&point=F0B6C8&area=true&area_color=702B45&hide_border=true&custom_title=Contribution%20Activity" width="100%" />
+
+</div>
 
 ### Outside the terminal
 
