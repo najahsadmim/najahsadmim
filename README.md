@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F3E5E9,50:E8CBD3,100:F3E5E9&height=80&section=header" width="100%" />
-</div>
-
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3B1023,50:702B45,100:A65B72&height=190&section=header&text=NAJAH%20SADMIM&fontSize=34&fontColor=F8E9EE&fontAlignY=42&font=Press%20Start%202P&animation=fadeIn" width="100%" />
