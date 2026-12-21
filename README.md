@@ -19,6 +19,12 @@
 
 </div>
 
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:F3E5E9,50:E8CBD3,100:F3E5E9&height=80&section=header" width="100%" />
+</div>
+
+
 ---
 
 ### A little about me
